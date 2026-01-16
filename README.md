@@ -1,0 +1,1 @@
+This repository has all the assignments from a SQL class.
